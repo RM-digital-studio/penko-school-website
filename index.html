@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ООУ „Петар Здравковски – Пенко“ — Бутел, Скопје</title>
+  <meta name="description" content="Веб-портал на ООУ „Петар Здравковски – Пенко“ во Општина Бутел, Скопје. Настава на македонски, албански и турски јазик, распореди, уписи, огласи и контакт." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipLink">Прескокни до главната содржина</a>
+
+  <!-- Top Utility Bar: Institutional Portal Links + 4-Language Switcher (MK -> SQ -> TR -> EN) -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="portal-links" aria-label="Official educational portals">
+        <span class="utility-label" data-i18n="quickPortalsLabel">Портали:</span>
+        <a href="https://ednevnik.edu.mk" target="_blank" rel="noopener noreferrer" class="portal-pill portal-pill--accent">
+          <span class="dot" aria-hidden="true"></span>
+          <span data-i18n="linkEdnevnik">Е-Дневник</span>
+        </a>
+        <a href="https://e-ucebnici.mon.gov.mk" target="_blank" rel="noopener noreferrer" class="portal-pill" data-i18n="linkEtextbooks">е-Учебници</a>
+        <a href="https://eduino.gov.mk" target="_blank" rel="noopener noreferrer" class="portal-pill" data-i18n="linkEduino">ЕДУИНО</a>
+        <a href="https://www.facebook.com/people/SHFK-Petar-Zdravkovski-Penko/100093351895419/" target="_blank" rel="noopener noreferrer" class="portal-pill" data-i18n="linkFacebook">Facebook</a>
+      </div>
+      <div class="utility-right">
+        <a href="tel:+38922616859" class="utility-contact">+389 2 261 6859</a>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="mk" title="Македонски">МК</button>
+          <button type="button" class="lang-btn" data-lang="sq" title="Shqip">SQ</button>
+          <button type="button" class="lang-btn" data-lang="tr" title="Türkçe">TR</button>
+          <button type="button" class="lang-btn" data-lang="en" title="English">EN</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <div class="brand-crest" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
+            <rect width="48" height="48" rx="12" fill="#13293D" />
+            <path d="M12 31L24 14L36 31" stroke="#E89A3C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M16 32H32" stroke="#FAF8F4" stroke-width="2.2" stroke-linecap="round" />
+            <circle cx="24" cy="23" r="3" fill="#C84B31" />
+            <path d="M14 36C18 33.5 21 33.5 24 35.5C27 33.5 30 33.5 34 36" stroke="#84C3A8" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-kicker" data-i18n="brandKicker">Општина Бутел • Скопје</span>
+          <strong class="brand-name" data-i18n="schoolName">ООУ „Петар Здравковски – Пенко“</strong>
+        </div>
+      </a>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+        <a href="#announcements" data-i18n="navAnnouncements">Огласи</a>
+        <a href="#enrollment" data-i18n="navEnrollment">Упис</a>
+        <a href="#academics" data-i18n="navAcademics">Настава и смени</a>
+        <a href="#projects" data-i18n="navProjects">Традиција и секции</a>
+        <a href="#about" data-i18n="navAbout">За училиштето</a>
+        <a href="#documents" data-i18n="navDocuments">Документи</a>
+        <a href="#contact" class="nav-cta" data-i18n="navContact">Контакт</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Top Info / Facebook Strip -->
+    <div class="alert-strip">
+      <div class="container alert-strip-inner">
+        <span class="badge badge--warm" data-i18n="alertBadge">1968 – 2026</span>
+        <p data-i18n="alertText">Настава на македонски, албански и турски јазик во Општина Бутел. Следете ги тековните настани на нашата официјална Facebook страница.</p>
+        <a href="https://www.facebook.com/people/SHFK-Petar-Zdravkovski-Penko/100093351895419/" target="_blank" rel="noopener noreferrer" class="alert-link" data-i18n="alertLink">Facebook страница ↗</a>
+      </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-eyebrow" data-i18n="heroEyebrow">Општина Бутел, Скопје • Одделенска и предметна настава (1–9)</div>
+          <h1 data-i18n="heroTitle">Учење за цел живот во мултикултурна, современа средина.</h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            Основано во 1968 година, ООУ „Петар Здравковски – Пенко“ ги обединува учениците од Бутел и околината со настава на македонски, албански и турски јазик и европски образовни стандарди.
+          </p>
+          <div class="hero-actions">
+            <a href="#academics" class="btn btn--primary" data-i18n="heroCtaPrimary">Смени и ѕвонење</a>
+            <a href="#enrollment" class="btn btn--secondary" data-i18n="heroCtaSecondary">Упис на првачиња</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>1.726</strong>
+              <span data-i18n="statStudents">Ученици</span>
+            </div>
+            <div class="stat-item">
+              <strong>104</strong>
+              <span data-i18n="statTeachers">Наставници</span>
+            </div>
+            <div class="stat-item">
+              <strong>МК • SQ • TR</strong>
+              <span data-i18n="statLangs">Наставни јазици</span>
+            </div>
+            <div class="stat-item">
+              <strong>13.928 m²</strong>
+              <span data-i18n="statYard">Училишен двор</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="campus-card">
+            <svg viewBox="0 0 460 360" class="campus-svg" role="img" aria-label="Illustration of OOU Petar Zdravkovski-Penko campus in Butel, Skopje">
+              <defs>
+                <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#DCEEF8" />
+                  <stop offset="100%" stop-color="#FAF8F4" />
+                </linearGradient>
+              </defs>
+              <rect width="460" height="360" rx="20" fill="url(#skyGrad)" />
+              <path d="M0 245 Q90 190 190 225 T380 210 T460 235 L460 360 L0 360 Z" fill="#CFE3D7" />
+              <path d="M0 265 Q140 230 260 255 T460 245 L460 360 L0 360 Z" fill="#A9CDBB" />
+              <circle cx="385" cy="72" r="30" fill="#F4C266" />
+              <circle cx="385" cy="72" r="42" fill="#F4C266" opacity="0.22" />
+              <rect x="75" y="150" width="310" height="145" rx="8" fill="#FFFFFF" stroke="#13293D" stroke-width="2.5" />
+              <path d="M62 155 L230 92 L398 155 Z" fill="#C84B31" stroke="#13293D" stroke-width="2.5" stroke-linejoin="round" />
+              <rect x="195" y="112" width="70" height="44" rx="4" fill="#FAF8F4" stroke="#13293D" stroke-width="2" />
+              <circle cx="230" cy="134" r="13" fill="#13293D" />
+              <path d="M230 126 V134 L236 137" stroke="#E89A3C" stroke-width="2" stroke-linecap="round" />
+              <g fill="#BFE0F5" stroke="#13293D" stroke-width="1.8">
+                <rect x="98" y="176" width="32" height="36" rx="3" />
+                <rect x="144" y="176" width="32" height="36" rx="3" />
+                <rect x="284" y="176" width="32" height="36" rx="3" />
+                <rect x="330" y="176" width="32" height="36" rx="3" />
+                <rect x="98" y="230" width="32" height="36" rx="3" />
+                <rect x="144" y="230" width="32" height="36" rx="3" />
+                <rect x="284" y="230" width="32" height="36" rx="3" />
+                <rect x="330" y="230" width="32" height="36" rx="3" />
+              </g>
+              <rect x="202" y="220" width="56" height="75" rx="4" fill="#13293D" />
+              <rect x="210" y="228" width="18" height="67" rx="2" fill="#E89A3C" />
+              <rect x="232" y="228" width="18" height="67" rx="2" fill="#E89A3C" />
+              <path d="M190 220 L230 198 L270 220 Z" fill="#2D6A4F" stroke="#13293D" stroke-width="2" />
+              <rect x="0" y="295" width="460" height="65" fill="#7FB685" />
+              <path d="M180 360 L205 295 H255 L280 360 Z" fill="#EFE7DA" />
+              <circle cx="48" cy="252" r="24" fill="#2D6A4F" />
+              <rect x="44" y="272" width="8" height="28" fill="#6F4E37" />
+              <circle cx="416" cy="258" r="21" fill="#3B815E" />
+              <rect x="412" y="276" width="8" height="24" fill="#6F4E37" />
+              <rect x="292" y="305" width="118" height="26" rx="6" fill="#FFFFFF" stroke="#2D6A4F" stroke-width="2" />
+              <text x="351" y="322" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" font-weight="700" fill="#2D6A4F">BUTEL • EST. 1968</text>
+            </svg>
+            <div class="campus-caption">
+              <span class="caption-badge" data-i18n="campusBadge">Бутел, Скопје</span>
+              <span data-i18n="campusCaption">Објект од 5.385 m² и простран двор од 13.928 m² (фотографии од наставата наскоро)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Announcements & Facebook Feed Link -->
+    <section class="section" id="announcements">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="annKicker">Училишни новости</span>
+            <h2 data-i18n="annTitle">Соопштенија и Активности</h2>
+          </div>
+          <div class="filter-pills" role="tablist" aria-label="Announcement categories" id="noticeFilters">
+            <button type="button" class="pill active" data-category="all" data-i18n="filterAll">Сите</button>
+            <button type="button" class="pill" data-category="notices" data-i18n="filterNotices">Соопштенија</button>
+            <button type="button" class="pill" data-category="enrollment" data-i18n="filterEnrollment">Уписи</button>
+            <button type="button" class="pill" data-category="events" data-i18n="filterEvents">Настани</button>
+          </div>
+        </div>
+
+        <div class="cards-grid cards-grid--3" id="noticesGrid"></div>
+
+        <div class="social-callout">
+          <div>
+            <strong data-i18n="fbCalloutTitle">Официјална Facebook страница на училиштето</strong>
+            <p data-i18n="fbCalloutDesc">Најновите објави, фотографии од настани, натпревари и активности се објавуваат редовно на Facebook профилот на училиштето.</p>
+          </div>
+          <a href="https://www.facebook.com/people/SHFK-Petar-Zdravkovski-Penko/100093351895419/" target="_blank" rel="noopener noreferrer" class="btn btn--primary" data-i18n="fbCalloutBtn">Отвори Facebook ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1st Grade Enrollment & Catchment Area (Упис на првачиња и Реонизација) -->
+    <section class="section section--tinted" id="enrollment">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="enrKicker">За идните првачиња</span>
+            <h2 data-i18n="enrTitle">Упис во прво одделение и Реонизација</h2>
+          </div>
+          <button type="button" class="btn btn--outline btn--sm" id="printChecklistBtn" data-i18n="printChecklist">Печати листа</button>
+        </div>
+
+        <div class="enrollment-grid">
+          <div class="panel">
+            <h3 data-i18n="enrStepsTitle">Постапка за упис</h3>
+            <ol class="steps-list">
+              <li>
+                <strong data-i18n="enrStep1Title">1. Реонизација (Општина Бутел)</strong>
+                <p data-i18n="enrStep1Desc">Уписот се врши согласно реонот утврден од Општина Бутел. Точниот список на улици и канцеларијата за прием ги потврдува училишната служба.</p>
+              </li>
+              <li>
+                <strong data-i18n="enrStep2Title">2. Потребни потврди</strong>
+                <p data-i18n="enrStep2Desc">Извод од матична книга на родените и лекарски потврди (вакцинација, стоматолошки и офталмолошки преглед).</p>
+              </li>
+              <li>
+                <strong data-i18n="enrStep3Title">3. Електронска или физичка пријава</strong>
+                <p data-i18n="enrStep3Desc">Аплицирање преку националниот портал uslugi.gov.mk или лично во училиштето на ул. Втора македонска бригада бр. 84.</p>
+              </li>
+              <li>
+                <strong data-i18n="enrStep4Title">4. Избор на наставен јазик</strong>
+                <p data-i18n="enrStep4Desc">При запишувањето родителите го избираат наставниот јазик (македонски, албански или турски).</p>
+              </li>
+            </ol>
+
+            <div class="checklist-box">
+              <div class="checklist-header">
+                <h4 data-i18n="checklistTitle">Листа на документи за проверка</h4>
+                <span class="checklist-progress" id="checklistProgress">0 / 5</span>
+              </div>
+              <div class="checklist-items" id="checklistItems"></div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3 data-i18n="enrFormTitle">Барање информација за упис</h3>
+            <p class="panel-sub" data-i18n="enrFormSub">Подгответе порака до училишната администрација за термин, реон или наставен јазик.</p>
+            <form id="enrollmentForm" class="stack-form" novalidate>
+              <div class="form-row">
+                <label for="parentName" data-i18n="lblParentName">Име и презиме на родител / старател</label>
+                <input type="text" id="parentName" required data-placeholder-i18n="phParentName" placeholder="Име и презиме" />
+              </div>
+              <div class="form-row">
+                <label for="childName" data-i18n="lblChildName">Име и презиме на детето</label>
+                <input type="text" id="childName" required data-placeholder-i18n="phChildName" placeholder="Име и презиме на детето" />
+              </div>
+              <div class="form-split">
+                <div class="form-row">
+                  <label for="instructionLang" data-i18n="lblInstructionLang">Наставен јазик</label>
+                  <select id="instructionLang">
+                    <option value="mk" data-i18n="langOptionMk">Македонски</option>
+                    <option value="sq" data-i18n="langOptionSq">Албански (Shqip)</option>
+                    <option value="tr" data-i18n="langOptionTr">Турски (Türkçe)</option>
+                  </select>
+                </div>
+                <div class="form-row">
+                  <label for="parentPhone" data-i18n="lblPhone">Телефон</label>
+                  <input type="tel" id="parentPhone" required placeholder="+389 7X XXX XXX" />
+                </div>
+              </div>
+              <div class="form-row">
+                <label for="streetAddress" data-i18n="lblStreet">Улица / Населба</label>
+                <input type="text" id="streetAddress" required data-placeholder-i18n="phStreet" placeholder="пр. ул. Втора македонска бригада, Бутел" />
+              </div>
+              <div class="form-row checkbox-inline">
+                <input type="checkbox" id="extendedStayNeed" />
+                <label for="extendedStayNeed" data-i18n="lblExtendedStay">Заинтересирани за продолжен престој (ограничен капацитет)</label>
+              </div>
+              <button type="submit" class="btn btn--primary btn--full" data-i18n="btnSubmitPreReg">Подготви барање</button>
+              <div class="form-feedback" id="enrollmentFeedback" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academics & Shifts (Настава и Смени) -->
+    <section class="section" id="academics">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="acadKicker">Дневна организација</span>
+            <h2 data-i18n="acadTitle">Смени, Часови и Продолжен престој</h2>
+          </div>
+          <div class="tab-buttons" role="tablist" aria-label="Schedule tabs" id="academicsTabs">
+            <button type="button" class="tab-btn active" data-tab="bells" data-i18n="tabBells">Смени и ѕвонење</button>
+            <button type="button" class="tab-btn" data-tab="remedial" data-i18n="tabRemedial">Додатна / Дополнителна</button>
+            <button type="button" class="tab-btn" data-tab="canteen" data-i18n="tabCanteen">Продолжен престој</button>
+          </div>
+        </div>
+
+        <!-- Tab 1: Exact Shifts provided by user -->
+        <div class="tab-panel active" id="tab-bells">
+          <div class="two-col">
+            <div class="panel">
+              <div class="panel-badge-row">
+                <h3 data-i18n="shift1Title">Прва смена (Утринска)</h3>
+                <span class="badge badge--green">07:30 – 12:30</span>
+              </div>
+              <p class="panel-sub" data-i18n="shift1Meta">Часовите траат 40 минути • Голем одмор од 20 минути по 3-тиот час.</p>
+              <div class="table-wrap">
+                <table class="schedule-table">
+                  <thead>
+                    <tr>
+                      <th data-i18n="thPeriod">Час</th>
+                      <th data-i18n="thTime">Време</th>
+                      <th data-i18n="thNotes">Забелешка</th>
+                    </tr>
+                  </thead>
+                  <tbody id="morningScheduleBody"></tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="panel">
+              <div class="panel-badge-row">
+                <h3 data-i18n="shift2Title">Втора смена (Попладневна)</h3>
+                <span class="badge badge--navy">13:00 – 17:20</span>
+              </div>
+              <p class="panel-sub" data-i18n="shift2Meta">Часовите траат 40 минути • Голем одмор од 20 минути по 2-риот час.</p>
+              <div class="table-wrap">
+                <table class="schedule-table">
+                  <thead>
+                    <tr>
+                      <th data-i18n="thPeriod">Час</th>
+                      <th data-i18n="thTime">Време</th>
+                      <th data-i18n="thNotes">Забелешка</th>
+                    </tr>
+                  </thead>
+                  <tbody id="afternoonScheduleBody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <p class="schedule-footnote" data-i18n="bellFootnote">* Точните минути на малите одмори помеѓу часовите ќе бидат потврдени од училишната администрација.</p>
+        </div>
+
+        <!-- Tab 2: Remedial / Additional (Pending from staff) -->
+        <div class="tab-panel" id="tab-remedial">
+          <div class="panel">
+            <div class="table-toolbar">
+              <div>
+                <h3 data-i18n="remedialHeading">Распоред за додатна и дополнителна настава</h3>
+                <p class="panel-sub" data-i18n="remedialSub">Овој дел се пополнува со тековните полугодишни термини од наставниците.</p>
+              </div>
+              <div class="toolbar-controls">
+                <input type="search" id="remedialSearch" class="search-input" data-placeholder-i18n="phSearchSubject" placeholder="Пребарај предмет или јазик..." />
+                <select id="remedialGradeFilter" class="select-input" aria-label="Filter by grade">
+                  <option value="all" data-i18n="optAllGrades">Сите одделенија</option>
+                  <option value="1-5" data-i18n="optGrades15">1–5 одделение</option>
+                  <option value="6-9" data-i18n="optGrades69">6–9 одделение</option>
+                </select>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table class="schedule-table">
+                <thead>
+                  <tr>
+                    <th data-i18n="thSubject">Предмет</th>
+                    <th data-i18n="thType">Вид</th>
+                    <th data-i18n="thGrade">Одделение</th>
+                    <th data-i18n="thDayTime">Термин</th>
+                    <th data-i18n="thTeacher">Наставник / Статус</th>
+                  </tr>
+                </thead>
+                <tbody id="remedialBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: Optional Extended Stay -->
+        <div class="tab-panel" id="tab-canteen">
+          <div class="two-col">
+            <div class="panel">
+              <div class="panel-badge-row">
+                <h3 data-i18n="extendedTitle">Продолжен престој</h3>
+                <span class="badge badge--warm" data-i18n="extendedBadge">Опционално • Ограничен капацитет</span>
+              </div>
+              <p data-i18n="extendedDesc">Училиштето нуди можност за продолжен престој со ограничен просторен капацитет. Уписот и условите се потврдуваат директно со училишната служба.</p>
+              <ul class="bullet-list" id="extendedPoints"></ul>
+            </div>
+            <div class="panel">
+              <h3 data-i18n="menuTitle">Информации за ужина / исхрана</h3>
+              <p class="panel-sub" data-i18n="menuSub">Податоците за менито и организацијата на оброците се дополнуваат од училиштето.</p>
+              <div class="menu-list" id="weeklyMenu"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tradition, Values & Clubs -->
+    <section class="section section--tinted" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="projKicker">Традиција и вредности</span>
+            <h2 data-i18n="projTitle">Визија, Мултикултурност и Секции</h2>
+          </div>
+        </div>
+        <div class="cards-grid cards-grid--3" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- About School & Staff (Лична карта и Кадар) -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="aboutKicker">Идентитет на училиштето</span>
+            <h2 data-i18n="aboutTitle">Лична карта и Раководство</h2>
+          </div>
+        </div>
+
+        <div class="id-card-grid">
+          <div class="panel id-card">
+            <h3 data-i18n="idCardTitle">Официјална лична карта</h3>
+            <dl class="id-list" id="schoolIdList"></dl>
+          </div>
+          <div class="panel inclusion-card">
+            <span class="badge badge--green" data-i18n="inclusionBadge">1968 • Традиција</span>
+            <h3 data-i18n="inclusionTitle">Ученикот во центарот на наставата</h3>
+            <p data-i18n="inclusionDesc">
+              Основано на 17.07.1968 година (Општина Кале) и верифицирано во 1994 година, училиштето згрижува 1.726 ученици од повеќе националности и културни средини, градејќи знаење, соживот и вештини за живот.
+            </p>
+            <div class="office-hours-box">
+              <strong data-i18n="officeHoursTitle">Педагошко-психолошка служба и прием</strong>
+              <span data-i18n="officeHoursText">Приемните часови за родители ќе бидат објавени по потврда од стручната служба.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="staff-block">
+          <div class="staff-toolbar">
+            <h3 data-i18n="staffTitle">Раководство и Наставен кадар (104 наставници)</h3>
+            <div class="filter-pills" id="staffFilters">
+              <button type="button" class="pill active" data-dept="all" data-i18n="deptAll">Сите</button>
+              <button type="button" class="pill" data-dept="leadership" data-i18n="deptLeadership">Раководство и служба</button>
+              <button type="button" class="pill" data-dept="primary" data-i18n="deptPrimary">Одделенска настава</button>
+              <button type="button" class="pill" data-dept="subject" data-i18n="deptSubject">Предметна настава</button>
+            </div>
+          </div>
+          <div class="staff-grid" id="staffGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Public Documents (Документи) -->
+    <section class="section section--tinted" id="documents">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="docKicker">Транспарентност</span>
+            <h2 data-i18n="docTitle">Училишни документи (за поставување)</h2>
+          </div>
+        </div>
+        <div class="docs-grid" id="docsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Contact & Location -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="contactKicker">Контакт податоци</span>
+            <h2 data-i18n="contactTitle">Контакт и Локација во Бутел</h2>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="panel">
+            <h3 data-i18n="contactInfoTitle">Училишна администрација</h3>
+            <ul class="contact-list">
+              <li>
+                <strong data-i18n="lblAddress">Адреса:</strong>
+                <span data-i18n="valAddress">ул. Втора македонска бригада бр. 84, Бутел, 1000 Скопје</span>
+              </li>
+              <li>
+                <strong data-i18n="lblPhoneLabel">Телефон:</strong>
+                <a href="tel:+38922616859">+389 2 261 6859</a>
+              </li>
+              <li>
+                <strong data-i18n="lblEmailLabel">Е-пошта:</strong>
+                <span>
+                  <a href="mailto:ou-petarzdravkovskipenko-butel@schools.mk">ou-petarzdravkovskipenko-butel@schools.mk</a> /
+                  <a href="mailto:petarzdravkovski@yahoo.com">petarzdravkovski@yahoo.com</a>
+                </span>
+              </li>
+              <li>
+                <strong data-i18n="lblSocialLabel">Facebook:</strong>
+                <a href="https://www.facebook.com/people/SHFK-Petar-Zdravkovski-Penko/100093351895419/" target="_blank" rel="noopener noreferrer" data-i18n="valSocialLink">SH.F.K “Petar Zdravkovski-Penko” ↗</a>
+              </li>
+            </ul>
+
+            <div class="map-preview" role="region" aria-label="Butel Skopje map preview">
+              <svg viewBox="0 0 420 180" class="map-svg" aria-hidden="true">
+                <rect width="420" height="180" rx="12" fill="#EAF2EE" />
+                <path d="M20 75 Q180 65 400 82" stroke="#FFFFFF" stroke-width="11" fill="none" />
+                <path d="M130 12 V168" stroke="#FFFFFF" stroke-width="8" />
+                <path d="M285 12 V168" stroke="#FFFFFF" stroke-width="7" />
+                <circle cx="215" cy="74" r="24" fill="#C84B31" opacity="0.18" />
+                <circle cx="215" cy="74" r="10" fill="#C84B31" stroke="#FFFFFF" stroke-width="3" />
+                <rect x="230" y="34" width="166" height="24" rx="6" fill="#13293D" />
+                <text x="313" y="50" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" font-weight="600" fill="#FFFFFF">ООУ Петар Здравковски-Пенко</text>
+                <text x="30" y="102" font-family="Inter, sans-serif" font-size="9.5" font-weight="600" fill="#3B6E8C">ул. Втора македонска бригада бр. 84</text>
+                <text x="320" y="156" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#2D6A4F">Општина Бутел</text>
+              </svg>
+              <a href="https://www.openstreetmap.org/search?query=Vtora+Makedonska+Brigada+84+Skopje" target="_blank" rel="noopener noreferrer" class="map-link" data-i18n="openMapLink">Отвори локација во OpenStreetMap ↗</a>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3 data-i18n="contactFormTitle">Испратете порака до училиштето</h3>
+            <form id="contactForm" class="stack-form" novalidate>
+              <div class="form-row">
+                <label for="contactName" data-i18n="lblYourName">Вашето име</label>
+                <input type="text" id="contactName" required data-placeholder-i18n="phYourName" placeholder="Име и презиме" />
+              </div>
+              <div class="form-row">
+                <label for="contactEmail" data-i18n="lblYourEmail">Е-пошта</label>
+                <input type="email" id="contactEmail" required placeholder="ime@primer.mk" />
+              </div>
+              <div class="form-row">
+                <label for="contactTopic" data-i18n="lblTopic">Тема</label>
+                <select id="contactTopic">
+                  <option value="enrollment" data-i18n="topicEnrollment">Упис на првачиња</option>
+                  <option value="certificates" data-i18n="topicCertificates">Потврди / Документи</option>
+                  <option value="extended" data-i18n="topicExtended">Продолжен престој</option>
+                  <option value="general" data-i18n="topicGeneral">Општо прашање</option>
+                </select>
+              </div>
+              <div class="form-row">
+                <label for="contactMessage" data-i18n="lblMessage">Порака</label>
+                <textarea id="contactMessage" rows="4" required data-placeholder-i18n="phMessage" placeholder="Напишете го вашето прашање..."></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary btn--full" data-i18n="btnSendMessage">Испрати преку е-пошта</button>
+              <div class="form-feedback" id="contactFeedback" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong class="footer-brand" data-i18n="schoolName">ООУ „Петар Здравковски – Пенко“</strong>
+        <p class="footer-desc" data-i18n="footerDesc">
+          Општинско основно училиште во Општина Бутел, Скопје (од 1968 г.). Настава на македонски, албански и турски јазик.
+        </p>
+      </div>
+      <div>
+        <h4 data-i18n="footerPortals">Образовни портали</h4>
+        <ul class="footer-links">
+          <li><a href="https://ednevnik.edu.mk" target="_blank" rel="noopener noreferrer">Е-Дневник</a></li>
+          <li><a href="https://e-ucebnici.mon.gov.mk" target="_blank" rel="noopener noreferrer">е-Учебници</a></li>
+          <li><a href="https://eduino.gov.mk" target="_blank" rel="noopener noreferrer">ЕДУИНО</a></li>
+          <li><a href="https://www.facebook.com/people/SHFK-Petar-Zdravkovski-Penko/100093351895419/" target="_blank" rel="noopener noreferrer">Facebook — SH.F.K Penko</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footerQuickNav">Брзи линкови</h4>
+        <ul class="footer-links">
+          <li><a href="#announcements" data-i18n="navAnnouncements">Огласи</a></li>
+          <li><a href="#enrollment" data-i18n="navEnrollment">Упис</a></li>
+          <li><a href="#academics" data-i18n="navAcademics">Настава и смени</a></li>
+          <li><a href="#documents" data-i18n="navDocuments">Документи</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span data-i18n="footerCopy">© 2026 ООУ „Петар Здравковски – Пенко“ — Бутел, Скопје.</span>
+      <a href="#top" data-i18n="backToTop">Најгоре ↑</a>
+    </div>
+  </footer>
+
+  <!-- Shared Detail Modal -->
+  <div class="modal-backdrop" id="detailModal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">×</button>
+      <span class="badge badge--navy" id="modalBadge">Notice</span>
+      <h3 id="modalTitle">Title</h3>
+      <p class="modal-meta" id="modalMeta"></p>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn--secondary btn--sm" id="modalCloseBtn" data-i18n="btnClose">Затвори</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
