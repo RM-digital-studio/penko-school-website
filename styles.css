@@ -1371,6 +1371,31 @@ a:hover {
   color: #fff;
 }
 
+.footer-bottom-links {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.footer-staff-btn {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: #a9bac8;
+  cursor: pointer;
+}
+
+.footer-staff-btn:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.sync-remember {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
 /* Modal */
 .modal-backdrop {
   position: fixed;

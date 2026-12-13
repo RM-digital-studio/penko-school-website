@@ -138,7 +138,6 @@
               <button type="button" class="pill" data-category="enrollment" data-i18n="filterEnrollment">Уписи</button>
               <button type="button" class="pill" data-category="events" data-i18n="filterEvents">Настани</button>
             </div>
-            <button type="button" class="btn btn--outline btn--sm" id="openStaffManagerBtn" data-i18n="btnManageNotices">+ Управување (Кадар)</button>
           </div>
         </div>
 
@@ -525,7 +524,10 @@
     </div>
     <div class="container footer-bottom">
       <span data-i18n="footerCopy">© 2026 ООУ „Петар Здравковски – Пенко“ — Бутел, Скопје.</span>
-      <a href="#top" data-i18n="backToTop">Најгоре ↑</a>
+      <div class="footer-bottom-links">
+        <button type="button" class="footer-staff-btn" id="openStaffManagerBtn" data-i18n="btnManageNotices">Најава за кадар</button>
+        <a href="#top" data-i18n="backToTop">Најгоре ↑</a>
+      </div>
     </div>
   </footer>
 
@@ -551,15 +553,19 @@
       <h3 id="staffModalTitle" data-i18n="staffMgrTitle">Управување со соопштенија (Кадар)</h3>
       <p class="modal-meta" data-i18n="staffMgrSub">Додавајте или бришете објави во сите категории. Доколку преводот е празен, автоматски се прикажува примарниот јазик.</p>
 
-      <details class="sync-details">
-        <summary data-i18n="syncSetupSummary">Поврзување за објава во живо (GitHub Live Sync)</summary>
+      <details class="sync-details" id="syncDetailsBox" open>
+        <summary data-i18n="syncSetupSummary">Најава со клуч за кадар (Staff Key)</summary>
         <div class="sync-box">
-          <p class="panel-sub" data-i18n="syncSetupHelp">Внесете го GitHub Fine-Grained токенот за репозиториумот (само еднаш на овој уред) за промените да бидат видливи за сите родители. Без токен, промените се зачувуваат пробно во овој прелистувач.</p>
+          <p class="panel-sub" data-i18n="syncSetupHelp">Залепете го тајниот клуч за објавување (GitHub Fine-Grained Token) за промените да бидат видливи за сите родители. Без клуч, можете само да тестирате во пробен режим на овој уред.</p>
           <div class="sync-row">
             <input type="password" id="ghTokenInput" autocomplete="off" data-placeholder-i18n="phGhToken" placeholder="github_pat_..." />
             <button type="button" class="btn btn--secondary btn--sm" id="saveGhTokenBtn" data-i18n="btnSaveToken">Поврзи</button>
             <button type="button" class="btn btn--outline btn--sm" id="clearGhTokenBtn" data-i18n="btnDisconnectToken">Исклучи</button>
           </div>
+          <label class="checkbox-inline sync-remember">
+            <input type="checkbox" id="rememberGhToken" checked />
+            <span data-i18n="lblRememberKey">Зачувај го клучот на овој уред</span>
+          </label>
           <div class="sync-utility-actions">
             <button type="button" class="card-action" id="downloadNoticesJsonBtn" data-i18n="btnDownloadJson">Преземи notices.json</button>
             <button type="button" class="card-action" id="resetDraftNoticesBtn" data-i18n="btnResetDrafts">Врати оригинални објави</button>

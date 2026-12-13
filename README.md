@@ -16,10 +16,9 @@ Web portal tailored for **ООУ „Петар Здравковски – Пен
 - **Daytime Care:** Offered for Grades 1–5 when both parents are employed.
 - **Catchment Streets:** Official 10-street list for Butel / Skopje-North included in Enrollment & Documents.
 - **Official Facebook Link:** Integrated in header, notices, and contact sections.
-- **Announcement System (`notices.json` + On-Site Staff Manager):**
+- **Announcement System (`notices.json` + Staff Key Administration):**
   - Visitors load live notices from `notices.json` (with `data.js` fallback).
-  - Staff click **+ Управување (Кадар) / + Manage (Staff)** inside the Announcements section to post or delete announcements in **Notices**, **Enrollment**, or **Events**, with primary language required and optional translations.
-  - Supports **Local Preview Mode** immediately, or **Live GitHub Sync** with a repo-scoped GitHub Fine-Grained Token.
+  - Staff open **Најава за кадар / Staff Login** in the footer (or visit `#staff-admin`) and paste a repository-scoped GitHub Fine-Grained Token (verified for write permission before saving) to post or delete announcements in **Notices**, **Enrollment**, or **Events**.
 - **Photos & Official Logo (`images/`):**
   - `images/logo.jpg` — Official school rainbow/book logo & favicon
   - `images/campus-exterior.jpg` — Exterior & courtyard

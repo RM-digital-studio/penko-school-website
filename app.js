@@ -90,7 +90,7 @@
   }
 
   function getGhToken() {
-    return localStorage.getItem("penkoGhToken") || "";
+    return sessionStorage.getItem("penkoGhToken") || localStorage.getItem("penkoGhToken") || "";
   }
 
   function updateSyncBadge() {
@@ -99,6 +99,8 @@
     const hasToken = Boolean(getGhToken());
     badge.textContent = hasToken ? t("syncModeLive") : t("syncModePreview");
     badge.className = `badge ${hasToken ? "badge--green" : "badge--warm"}`;
+    const detailsBox = $("#syncDetailsBox");
+    if (detailsBox) detailsBox.open = !hasToken;
   }
 
   async function loadLiveNotices() {
@@ -558,17 +560,46 @@
 
   $("#noticePrimaryLang").addEventListener("change", renderOptionalTranslationInputs);
 
-  $("#saveGhTokenBtn").addEventListener("click", () => {
+  $("#saveGhTokenBtn").addEventListener("click", async () => {
     const token = $("#ghTokenInput").value.trim();
+    const remember = $("#rememberGhToken").checked;
     const feedback = $("#staffNoticeFeedback");
     if (!token) return;
-    localStorage.setItem("penkoGhToken", token);
-    updateSyncBadge();
-    feedback.className = "form-feedback ok";
-    feedback.textContent = t("tokenSavedMsg");
+
+    feedback.className = "form-feedback";
+    feedback.textContent = t("verifyingKeyMsg");
+
+    try {
+      const cfg = data.githubConfig;
+      const res = await fetch(`https://api.github.com/repos/${cfg.owner}/${cfg.repo}`, {
+        headers: {
+          Accept: "application/vnd.github+json",
+          Authorization: `Bearer ${token}`
+        }
+      });
+      const repoInfo = await res.json().catch(() => ({}));
+      if (!res.ok || !repoInfo.permissions?.push) {
+        feedback.className = "form-feedback err";
+        feedback.textContent = t("invalidKeyMsg");
+        return;
+      }
+
+      sessionStorage.removeItem("penkoGhToken");
+      localStorage.removeItem("penkoGhToken");
+      if (remember) localStorage.setItem("penkoGhToken", token);
+      else sessionStorage.setItem("penkoGhToken", token);
+
+      updateSyncBadge();
+      feedback.className = "form-feedback ok";
+      feedback.textContent = t("tokenSavedMsg");
+    } catch (_) {
+      feedback.className = "form-feedback err";
+      feedback.textContent = t("invalidKeyMsg");
+    }
   });
 
   $("#clearGhTokenBtn").addEventListener("click", () => {
+    sessionStorage.removeItem("penkoGhToken");
     localStorage.removeItem("penkoGhToken");
     $("#ghTokenInput").value = "";
     updateSyncBadge();
@@ -801,4 +832,7 @@
 
   renderAll();
   loadLiveNotices();
+  if (window.location.hash === "#staff-admin") {
+    openStaffManager();
+  }
 })();
