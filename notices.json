@@ -1,0 +1,95 @@
+[
+  {
+    "id": 1,
+    "category": "events",
+    "badgeColor": "badge--warm",
+    "date": "4 Ноември",
+    "primaryLang": "mk",
+    "mk": {
+      "catLabel": "Патронен празник",
+      "title": "Патронен празник — 4 Ноември (1912)",
+      "summary": "На 4 ноември го одбележуваме денот на раѓањето на просветниот работник и дипломат Петар Здравковски – Пенко (4.11.1912).",
+      "full": "Училиштето традиционално го прославува својот патронен празник на 4 ноември во чест на Петар Здравковски – Пенко (роден на 4 ноември 1912 година), со ученички приредби и свечени активности."
+    },
+    "sq": {
+      "catLabel": "Patroni",
+      "title": "Dita e Patronatit — 4 Nëntor (1912)",
+      "summary": "Më 4 nëntor shënojmë ditëlindjen e arsimtarit dhe diplomatit Petar Zdravkovski – Penko (04.11.1912).",
+      "full": "Shkolla feston tradicionalisht Ditën e Patronatit më 4 nëntor për nder të Petar Zdravkovski – Penko (lindur më 4 nëntor 1912), me program dhe aktivitete të nxënësve."
+    },
+    "tr": {
+      "catLabel": "Okul Günü",
+      "title": "Okul Günü — 4 Kasım (1912)",
+      "summary": "4 Kasım tarihinde eğitimci ve diplomat Petar Zdravkovski – Penko'nun doğum günü (04.11.1912) anısına okul günümüzü kutluyoruz.",
+      "full": "Okulumuz geleneksel olarak 4 Kasım'da Petar Zdravkovski – Penko anısına (d. 4 Kasım 1912) öğrenci etkinlikleriyle Okul Günü'nü kutlamaktadır."
+    },
+    "en": {
+      "catLabel": "Patron Day",
+      "title": "Patron Day — November 4 (1912)",
+      "summary": "Every November 4 we celebrate Patron Day honoring educator and diplomat Petar Zdravkovski – Penko (born Nov 4, 1912).",
+      "full": "The school celebrates its annual Patron Day on November 4 in honor of Petar Zdravkovski – Penko (born November 4, 1912), featuring student programs and school-wide celebrations."
+    }
+  },
+  {
+    "id": 2,
+    "category": "enrollment",
+    "badgeColor": "badge--navy",
+    "date": "Мај",
+    "primaryLang": "mk",
+    "mk": {
+      "catLabel": "Уписи",
+      "title": "Упис на првачиња и реонски улици",
+      "summary": "Запишување на македонски, албански и турски наставен јазик за улиците во нашиот реон во Бутел / Скопје-Север.",
+      "full": "Пријавувањето се реализира преку uslugi.gov.mk или во училиштето на ул. Втора македонска бригада бр. 84. Комплетниот список од 10 улици во реонот е објавен подолу во делот за упис."
+    },
+    "sq": {
+      "catLabel": "Regjistrimi",
+      "title": "Regjistrimi në klasë të parë dhe rrugët e reonit",
+      "summary": "Regjistrim në gjuhën maqedonase, shqipe dhe turke për rrugët që i takojnë reonit tonë në Butel / Shkup-Veri.",
+      "full": "Aplikimi bëhet përmes uslugi.gov.mk ose në shkollë në rr. Brigada e Dytë Maqedonase nr. 84. Lista e plotë me 10 rrugët e reonit gjendet më poshtë te seksioni i regjistrimit."
+    },
+    "tr": {
+      "catLabel": "Kayıt",
+      "title": "1. Sınıf Kayıtları ve Bölge Sokakları",
+      "summary": "Butel / Üsküp-Kuzey bölgesindeki sokaklar için Makedonca, Arnavutça ve Türkçe eğitim dillerinde kayıt.",
+      "full": "Başvurular uslugi.gov.mk üzerinden veya Vtora Makedonska Brigada No. 84 adresindeki okulda kabul edilir. Kayıt bölgesindeki 10 sokağın tam listesi aşağıdaki kayıt bölümünde yer almaktadır."
+    },
+    "en": {
+      "catLabel": "Enrollment",
+      "title": "1st Grade Enrollment & Catchment Streets",
+      "summary": "Enrollment in Macedonian, Albanian, and Turkish tracks for streets within our Butel / Skopje-North catchment zone.",
+      "full": "Applications take place via uslugi.gov.mk or in person at ul. Vtora Makedonska Brigada br. 84. All 10 official catchment streets are listed in the Enrollment section below."
+    }
+  },
+  {
+    "id": 3,
+    "category": "notices",
+    "badgeColor": "badge--green",
+    "date": "Тековно",
+    "primaryLang": "mk",
+    "mk": {
+      "catLabel": "Соопштение",
+      "title": "Следете ги тековните објави на Facebook",
+      "summary": "Сите фотографии од активности, прослави и дневни известувања се објавуваат на официјалниот Facebook профил.",
+      "full": "Најбрзиот извор на тековни настани и галерии од животот на училиштето е официјалната страница SH.F.K “Petar Zdravkovski-Penko” на Facebook."
+    },
+    "sq": {
+      "catLabel": "Njoftim",
+      "title": "Ndiqni publikimet aktuale në Facebook",
+      "summary": "Fotografitë nga aktivitetet, manifestimet dhe njoftimet ditore publikohen në profilin zyrtar në Facebook.",
+      "full": "Burimi më i shpejtë i lajmeve dhe fotografive nga aktivitetet shkollore është faqja zyrtare SH.F.K “Petar Zdravkovski-Penko” në Facebook."
+    },
+    "tr": {
+      "catLabel": "Duyuru",
+      "title": "Güncel Paylaşımları Facebook'tan Takip Edin",
+      "summary": "Etkinlik fotoğrafları, kutlamalar ve günlük duyurular resmi Facebook profilinde paylaşılmaktadır.",
+      "full": "Okul etkinliklerinden en güncel haberler ve fotoğraf galerileri için resmi SH.F.K “Petar Zdravkovski-Penko” Facebook sayfasını takip edebilirsiniz."
+    },
+    "en": {
+      "catLabel": "Notice",
+      "title": "Follow Live Announcements on Facebook",
+      "summary": "Photos from school events, celebrations, and daily updates are shared on the official Facebook profile.",
+      "full": "For the latest photos and live school announcements, follow the official SH.F.K “Petar Zdravkovski-Penko” Facebook page."
+    }
+  }
+]

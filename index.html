@@ -4,13 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ООУ „Петар Здравковски – Пенко“ — Бутел, Скопје</title>
-  <meta name="description" content="Веб-портал на ООУ „Петар Здравковски – Пенко“ во Општина Бутел, Скопје. Настава на македонски, албански и турски јазик, распореди, уписи, огласи и контакт." />
+  <meta name="description" content="Веб-портал на ООУ „Петар Здравковски – Пенко“ во Општина Бутел, Скопје. Настава на македонски, албански и турски јазик, смени, дневен престој, реонизација и контакт." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="images/logo.jpg" type="image/jpeg" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body id="top">
   <a class="skip-link" href="#main-content" data-i18n="skipLink">Прескокни до главната содржина</a>
 
   <!-- Top Utility Bar: Institutional Portal Links + 4-Language Switcher (MK -> SQ -> TR -> EN) -->
@@ -39,17 +40,11 @@
   </div>
 
   <!-- Main Navigation -->
-  <header class="site-header" id="top">
+  <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand">
-        <div class="brand-crest" aria-hidden="true">
-          <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
-            <rect width="48" height="48" rx="12" fill="#13293D" />
-            <path d="M12 31L24 14L36 31" stroke="#E89A3C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
-            <path d="M16 32H32" stroke="#FAF8F4" stroke-width="2.2" stroke-linecap="round" />
-            <circle cx="24" cy="23" r="3" fill="#C84B31" />
-            <path d="M14 36C18 33.5 21 33.5 24 35.5C27 33.5 30 33.5 34 36" stroke="#84C3A8" stroke-width="2" stroke-linecap="round" />
-          </svg>
+        <div class="brand-crest">
+          <img src="images/logo.jpg" alt="ООУ Петар Здравковски – Пенко лого" class="brand-logo" />
         </div>
         <div class="brand-text">
           <span class="brand-kicker" data-i18n="brandKicker">Општина Бутел • Скопје</span>
@@ -64,8 +59,8 @@
       <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
         <a href="#announcements" data-i18n="navAnnouncements">Огласи</a>
         <a href="#enrollment" data-i18n="navEnrollment">Упис</a>
-        <a href="#academics" data-i18n="navAcademics">Настава и смени</a>
-        <a href="#projects" data-i18n="navProjects">Традиција и секции</a>
+        <a href="#academics" data-i18n="navAcademics">Смени и дневен престој</a>
+        <a href="#projects" data-i18n="navProjects">Традиција и вредности</a>
         <a href="#about" data-i18n="navAbout">За училиштето</a>
         <a href="#documents" data-i18n="navDocuments">Документи</a>
         <a href="#contact" class="nav-cta" data-i18n="navContact">Контакт</a>
@@ -94,7 +89,7 @@
           </p>
           <div class="hero-actions">
             <a href="#academics" class="btn btn--primary" data-i18n="heroCtaPrimary">Смени и ѕвонење</a>
-            <a href="#enrollment" class="btn btn--secondary" data-i18n="heroCtaSecondary">Упис на првачиња</a>
+            <a href="#enrollment" class="btn btn--secondary" data-i18n="heroCtaSecondary">Упис и реонизација</a>
           </div>
           <div class="hero-stats">
             <div class="stat-item">
@@ -110,57 +105,18 @@
               <span data-i18n="statLangs">Наставни јазици</span>
             </div>
             <div class="stat-item">
-              <strong>13.928 m²</strong>
-              <span data-i18n="statYard">Училишен двор</span>
+              <strong>1968</strong>
+              <span data-i18n="statFounded">Основано</span>
             </div>
           </div>
         </div>
 
-        <div class="hero-visual" aria-hidden="true">
+        <div class="hero-visual">
           <div class="campus-card">
-            <svg viewBox="0 0 460 360" class="campus-svg" role="img" aria-label="Illustration of OOU Petar Zdravkovski-Penko campus in Butel, Skopje">
-              <defs>
-                <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stop-color="#DCEEF8" />
-                  <stop offset="100%" stop-color="#FAF8F4" />
-                </linearGradient>
-              </defs>
-              <rect width="460" height="360" rx="20" fill="url(#skyGrad)" />
-              <path d="M0 245 Q90 190 190 225 T380 210 T460 235 L460 360 L0 360 Z" fill="#CFE3D7" />
-              <path d="M0 265 Q140 230 260 255 T460 245 L460 360 L0 360 Z" fill="#A9CDBB" />
-              <circle cx="385" cy="72" r="30" fill="#F4C266" />
-              <circle cx="385" cy="72" r="42" fill="#F4C266" opacity="0.22" />
-              <rect x="75" y="150" width="310" height="145" rx="8" fill="#FFFFFF" stroke="#13293D" stroke-width="2.5" />
-              <path d="M62 155 L230 92 L398 155 Z" fill="#C84B31" stroke="#13293D" stroke-width="2.5" stroke-linejoin="round" />
-              <rect x="195" y="112" width="70" height="44" rx="4" fill="#FAF8F4" stroke="#13293D" stroke-width="2" />
-              <circle cx="230" cy="134" r="13" fill="#13293D" />
-              <path d="M230 126 V134 L236 137" stroke="#E89A3C" stroke-width="2" stroke-linecap="round" />
-              <g fill="#BFE0F5" stroke="#13293D" stroke-width="1.8">
-                <rect x="98" y="176" width="32" height="36" rx="3" />
-                <rect x="144" y="176" width="32" height="36" rx="3" />
-                <rect x="284" y="176" width="32" height="36" rx="3" />
-                <rect x="330" y="176" width="32" height="36" rx="3" />
-                <rect x="98" y="230" width="32" height="36" rx="3" />
-                <rect x="144" y="230" width="32" height="36" rx="3" />
-                <rect x="284" y="230" width="32" height="36" rx="3" />
-                <rect x="330" y="230" width="32" height="36" rx="3" />
-              </g>
-              <rect x="202" y="220" width="56" height="75" rx="4" fill="#13293D" />
-              <rect x="210" y="228" width="18" height="67" rx="2" fill="#E89A3C" />
-              <rect x="232" y="228" width="18" height="67" rx="2" fill="#E89A3C" />
-              <path d="M190 220 L230 198 L270 220 Z" fill="#2D6A4F" stroke="#13293D" stroke-width="2" />
-              <rect x="0" y="295" width="460" height="65" fill="#7FB685" />
-              <path d="M180 360 L205 295 H255 L280 360 Z" fill="#EFE7DA" />
-              <circle cx="48" cy="252" r="24" fill="#2D6A4F" />
-              <rect x="44" y="272" width="8" height="28" fill="#6F4E37" />
-              <circle cx="416" cy="258" r="21" fill="#3B815E" />
-              <rect x="412" y="276" width="8" height="24" fill="#6F4E37" />
-              <rect x="292" y="305" width="118" height="26" rx="6" fill="#FFFFFF" stroke="#2D6A4F" stroke-width="2" />
-              <text x="351" y="322" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" font-weight="700" fill="#2D6A4F">BUTEL • EST. 1968</text>
-            </svg>
+            <img src="images/campus-exterior.jpg" alt="ООУ Петар Здравковски – Пенко, Бутел, Скопје" class="campus-photo" />
             <div class="campus-caption">
               <span class="caption-badge" data-i18n="campusBadge">Бутел, Скопје</span>
-              <span data-i18n="campusCaption">Објект од 5.385 m² и простран двор од 13.928 m² (фотографии од наставата наскоро)</span>
+              <span data-i18n="campusCaption">ул. Втора македонска бригада бр. 84, Бутел</span>
             </div>
           </div>
         </div>
@@ -175,15 +131,32 @@
             <span class="section-kicker" data-i18n="annKicker">Училишни новости</span>
             <h2 data-i18n="annTitle">Соопштенија и Активности</h2>
           </div>
-          <div class="filter-pills" role="tablist" aria-label="Announcement categories" id="noticeFilters">
-            <button type="button" class="pill active" data-category="all" data-i18n="filterAll">Сите</button>
-            <button type="button" class="pill" data-category="notices" data-i18n="filterNotices">Соопштенија</button>
-            <button type="button" class="pill" data-category="enrollment" data-i18n="filterEnrollment">Уписи</button>
-            <button type="button" class="pill" data-category="events" data-i18n="filterEvents">Настани</button>
+          <div class="announcements-controls">
+            <div class="filter-pills" role="tablist" aria-label="Announcement categories" id="noticeFilters">
+              <button type="button" class="pill active" data-category="all" data-i18n="filterAll">Сите</button>
+              <button type="button" class="pill" data-category="notices" data-i18n="filterNotices">Соопштенија</button>
+              <button type="button" class="pill" data-category="enrollment" data-i18n="filterEnrollment">Уписи</button>
+              <button type="button" class="pill" data-category="events" data-i18n="filterEvents">Настани</button>
+            </div>
+            <button type="button" class="btn btn--outline btn--sm" id="openStaffManagerBtn" data-i18n="btnManageNotices">+ Управување (Кадар)</button>
           </div>
         </div>
 
-        <div class="cards-grid cards-grid--3" id="noticesGrid"></div>
+        <div class="cards-grid cards-grid--3" id="noticesFirstRow"></div>
+
+        <div class="notices-rest-layout" id="noticesRestWrap" hidden>
+          <div class="cards-grid cards-grid--3" id="noticesMoreGrid"></div>
+          <div class="show-less-rail">
+            <button type="button" class="btn btn--secondary btn--sm show-less-sticky" id="showLessNoticesBtn">
+              <span aria-hidden="true">▲</span>
+              <span data-i18n="btnShowLess">Прикажи помалку</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="notices-more-bar" id="noticesMoreBar" hidden>
+          <button type="button" class="btn btn--secondary" id="showMoreNoticesBtn" data-i18n="btnShowMore">Прикажи повеќе</button>
+        </div>
 
         <div class="social-callout">
           <div>
@@ -211,8 +184,8 @@
             <h3 data-i18n="enrStepsTitle">Постапка за упис</h3>
             <ol class="steps-list">
               <li>
-                <strong data-i18n="enrStep1Title">1. Реонизација (Општина Бутел)</strong>
-                <p data-i18n="enrStep1Desc">Уписот се врши согласно реонот утврден од Општина Бутел. Точниот список на улици и канцеларијата за прием ги потврдува училишната служба.</p>
+                <strong data-i18n="enrStep1Title">1. Реонизација (Општина Бутел / Скопје-Север)</strong>
+                <p data-i18n="enrStep1Desc">Уписот се врши согласно официјалниот список на улици во реонот на училиштето (види листа подолу).</p>
               </li>
               <li>
                 <strong data-i18n="enrStep2Title">2. Потребни потврди</strong>
@@ -227,6 +200,11 @@
                 <p data-i18n="enrStep4Desc">При запишувањето родителите го избираат наставниот јазик (македонски, албански или турски).</p>
               </li>
             </ol>
+
+            <div class="streets-box">
+              <h4 data-i18n="streetsBoxTitle">Улици во реонот на училиштето (Реонизација)</h4>
+              <ul class="streets-list" id="catchmentStreetsList"></ul>
+            </div>
 
             <div class="checklist-box">
               <div class="checklist-header">
@@ -265,11 +243,11 @@
               </div>
               <div class="form-row">
                 <label for="streetAddress" data-i18n="lblStreet">Улица / Населба</label>
-                <input type="text" id="streetAddress" required data-placeholder-i18n="phStreet" placeholder="пр. ул. Втора македонска бригада, Бутел" />
+                <input type="text" id="streetAddress" required data-placeholder-i18n="phStreet" placeholder="пр. ул. Втора македонска бригада" />
               </div>
               <div class="form-row checkbox-inline">
-                <input type="checkbox" id="extendedStayNeed" />
-                <label for="extendedStayNeed" data-i18n="lblExtendedStay">Заинтересирани за продолжен престој (ограничен капацитет)</label>
+                <input type="checkbox" id="daytimeCareNeed" />
+                <label for="daytimeCareNeed" data-i18n="lblDaytimeCare">Заинтересирани за дневен престој (1–5 одд., двајцата родители вработени)</label>
               </div>
               <button type="submit" class="btn btn--primary btn--full" data-i18n="btnSubmitPreReg">Подготви барање</button>
               <div class="form-feedback" id="enrollmentFeedback" aria-live="polite"></div>
@@ -279,22 +257,21 @@
       </div>
     </section>
 
-    <!-- Academics & Shifts (Настава и Смени) -->
+    <!-- Academics & Shifts (Смени и Дневен престој) -->
     <section class="section" id="academics">
       <div class="container">
         <div class="section-head">
           <div>
             <span class="section-kicker" data-i18n="acadKicker">Дневна организација</span>
-            <h2 data-i18n="acadTitle">Смени, Часови и Продолжен престој</h2>
+            <h2 data-i18n="acadTitle">Смени, Ѕвонење и Дневен престој</h2>
           </div>
           <div class="tab-buttons" role="tablist" aria-label="Schedule tabs" id="academicsTabs">
             <button type="button" class="tab-btn active" data-tab="bells" data-i18n="tabBells">Смени и ѕвонење</button>
-            <button type="button" class="tab-btn" data-tab="remedial" data-i18n="tabRemedial">Додатна / Дополнителна</button>
-            <button type="button" class="tab-btn" data-tab="canteen" data-i18n="tabCanteen">Продолжен престој</button>
+            <button type="button" class="tab-btn" data-tab="daycare" data-i18n="tabDaycare">Дневен престој (1–5 одд.)</button>
           </div>
         </div>
 
-        <!-- Tab 1: Exact Shifts provided by user -->
+        <!-- Tab 1: Exact Shifts provided by school staff -->
         <div class="tab-panel active" id="tab-bells">
           <div class="two-col">
             <div class="panel">
@@ -302,7 +279,7 @@
                 <h3 data-i18n="shift1Title">Прва смена (Утринска)</h3>
                 <span class="badge badge--green">07:30 – 12:30</span>
               </div>
-              <p class="panel-sub" data-i18n="shift1Meta">Часовите траат 40 минути • Голем одмор од 20 минути по 3-тиот час.</p>
+              <p class="panel-sub" data-i18n="shift1Meta">Часовите траат 40 минути • Без мали одмори • Еден голем одмор од 20 минути по 3-тиот час.</p>
               <div class="table-wrap">
                 <table class="schedule-table">
                   <thead>
@@ -322,7 +299,7 @@
                 <h3 data-i18n="shift2Title">Втора смена (Попладневна)</h3>
                 <span class="badge badge--navy">13:00 – 17:20</span>
               </div>
-              <p class="panel-sub" data-i18n="shift2Meta">Часовите траат 40 минути • Голем одмор од 20 минути по 2-риот час.</p>
+              <p class="panel-sub" data-i18n="shift2Meta">Часовите траат 40 минути • Без мали одмори • Еден голем одмор од 20 минути по 2-риот час.</p>
               <div class="table-wrap">
                 <table class="schedule-table">
                   <thead>
@@ -337,74 +314,43 @@
               </div>
             </div>
           </div>
-          <p class="schedule-footnote" data-i18n="bellFootnote">* Точните минути на малите одмори помеѓу часовите ќе бидат потврдени од училишната администрација.</p>
         </div>
 
-        <!-- Tab 2: Remedial / Additional (Pending from staff) -->
-        <div class="tab-panel" id="tab-remedial">
-          <div class="panel">
-            <div class="table-toolbar">
-              <div>
-                <h3 data-i18n="remedialHeading">Распоред за додатна и дополнителна настава</h3>
-                <p class="panel-sub" data-i18n="remedialSub">Овој дел се пополнува со тековните полугодишни термини од наставниците.</p>
-              </div>
-              <div class="toolbar-controls">
-                <input type="search" id="remedialSearch" class="search-input" data-placeholder-i18n="phSearchSubject" placeholder="Пребарај предмет или јазик..." />
-                <select id="remedialGradeFilter" class="select-input" aria-label="Filter by grade">
-                  <option value="all" data-i18n="optAllGrades">Сите одделенија</option>
-                  <option value="1-5" data-i18n="optGrades15">1–5 одделение</option>
-                  <option value="6-9" data-i18n="optGrades69">6–9 одделение</option>
-                </select>
-              </div>
-            </div>
-            <div class="table-wrap">
-              <table class="schedule-table">
-                <thead>
-                  <tr>
-                    <th data-i18n="thSubject">Предмет</th>
-                    <th data-i18n="thType">Вид</th>
-                    <th data-i18n="thGrade">Одделение</th>
-                    <th data-i18n="thDayTime">Термин</th>
-                    <th data-i18n="thTeacher">Наставник / Статус</th>
-                  </tr>
-                </thead>
-                <tbody id="remedialBody"></tbody>
-              </table>
-            </div>
-          </div>
-        </div>
-
-        <!-- Tab 3: Optional Extended Stay -->
-        <div class="tab-panel" id="tab-canteen">
+        <!-- Tab 2: Daytime Care (Grades 1-5, working parents) -->
+        <div class="tab-panel" id="tab-daycare">
           <div class="two-col">
             <div class="panel">
               <div class="panel-badge-row">
-                <h3 data-i18n="extendedTitle">Продолжен престој</h3>
-                <span class="badge badge--warm" data-i18n="extendedBadge">Опционално • Ограничен капацитет</span>
+                <h3 data-i18n="daycareTitle">Дневен престој</h3>
+                <span class="badge badge--warm" data-i18n="daycareBadge">1–5 одделение</span>
               </div>
-              <p data-i18n="extendedDesc">Училиштето нуди можност за продолжен престој со ограничен просторен капацитет. Уписот и условите се потврдуваат директно со училишната служба.</p>
-              <ul class="bullet-list" id="extendedPoints"></ul>
+              <p data-i18n="daycareDesc">Дневниот престој се нуди за учениците од прво до петто одделение. Право имаат децата чии двајца родители се вработени.</p>
+              <ul class="bullet-list" id="daycarePoints"></ul>
             </div>
             <div class="panel">
-              <h3 data-i18n="menuTitle">Информации за ужина / исхрана</h3>
-              <p class="panel-sub" data-i18n="menuSub">Податоците за менито и организацијата на оброците се дополнуваат од училиштето.</p>
-              <div class="menu-list" id="weeklyMenu"></div>
+              <h3 data-i18n="daycareEligibilityTitle">Кој има право и како се пријавува</h3>
+              <div class="menu-list" id="daycareCriteria"></div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Tradition, Values & Clubs -->
+    <!-- Tradition, Values & Campus -->
     <section class="section section--tinted" id="projects">
       <div class="container">
         <div class="section-head">
           <div>
             <span class="section-kicker" data-i18n="projKicker">Традиција и вредности</span>
-            <h2 data-i18n="projTitle">Визија, Мултикултурност и Секции</h2>
+            <h2 data-i18n="projTitle">Визија, Мултикултурност и Услови</h2>
           </div>
         </div>
         <div class="cards-grid cards-grid--3" id="projectsGrid"></div>
+
+        <div class="gallery-block" id="gallery">
+          <h3 class="gallery-heading" data-i18n="galleryTitle">Фото-галерија од училиштето</h3>
+          <div class="gallery-grid" id="galleryGrid"></div>
+        </div>
       </div>
     </section>
 
@@ -457,7 +403,7 @@
         <div class="section-head">
           <div>
             <span class="section-kicker" data-i18n="docKicker">Транспарентност</span>
-            <h2 data-i18n="docTitle">Училишни документи (за поставување)</h2>
+            <h2 data-i18n="docTitle">Училишни документи</h2>
           </div>
         </div>
         <div class="docs-grid" id="docsGrid"></div>
@@ -532,8 +478,8 @@
                 <select id="contactTopic">
                   <option value="enrollment" data-i18n="topicEnrollment">Упис на првачиња</option>
                   <option value="certificates" data-i18n="topicCertificates">Потврди / Документи</option>
-                  <option value="extended" data-i18n="topicExtended">Продолжен престој</option>
-                  <option value="general" data-i18n="topicGeneral">Општо прашање</option>
+                  <option value="daycare" data-i18n="topicDaycare">Дневен престој (1–5 одд.)</option>
+                  <option value="general" selected data-i18n="topicGeneral">Општо прашање</option>
                 </select>
               </div>
               <div class="form-row">
@@ -572,7 +518,7 @@
         <ul class="footer-links">
           <li><a href="#announcements" data-i18n="navAnnouncements">Огласи</a></li>
           <li><a href="#enrollment" data-i18n="navEnrollment">Упис</a></li>
-          <li><a href="#academics" data-i18n="navAcademics">Настава и смени</a></li>
+          <li><a href="#academics" data-i18n="navAcademics">Смени и дневен престој</a></li>
           <li><a href="#documents" data-i18n="navDocuments">Документи</a></li>
         </ul>
       </div>
@@ -593,6 +539,87 @@
       <div class="modal-body" id="modalBody"></div>
       <div class="modal-actions">
         <button type="button" class="btn btn--secondary btn--sm" id="modalCloseBtn" data-i18n="btnClose">Затвори</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Staff Announcement Manager Modal -->
+  <div class="modal-backdrop" id="staffNoticeModal" hidden>
+    <div class="modal-dialog modal-dialog--wide" role="dialog" aria-modal="true" aria-labelledby="staffModalTitle">
+      <button type="button" class="modal-close" id="staffModalClose" aria-label="Close manager">×</button>
+      <span class="badge badge--warm" id="staffSyncBadge" data-i18n="syncModePreview">Пробен режим (овој уред)</span>
+      <h3 id="staffModalTitle" data-i18n="staffMgrTitle">Управување со соопштенија (Кадар)</h3>
+      <p class="modal-meta" data-i18n="staffMgrSub">Додавајте или бришете објави во сите категории. Доколку преводот е празен, автоматски се прикажува примарниот јазик.</p>
+
+      <details class="sync-details">
+        <summary data-i18n="syncSetupSummary">Поврзување за објава во живо (GitHub Live Sync)</summary>
+        <div class="sync-box">
+          <p class="panel-sub" data-i18n="syncSetupHelp">Внесете го GitHub Fine-Grained токенот за репозиториумот (само еднаш на овој уред) за промените да бидат видливи за сите родители. Без токен, промените се зачувуваат пробно во овој прелистувач.</p>
+          <div class="sync-row">
+            <input type="password" id="ghTokenInput" autocomplete="off" data-placeholder-i18n="phGhToken" placeholder="github_pat_..." />
+            <button type="button" class="btn btn--secondary btn--sm" id="saveGhTokenBtn" data-i18n="btnSaveToken">Поврзи</button>
+            <button type="button" class="btn btn--outline btn--sm" id="clearGhTokenBtn" data-i18n="btnDisconnectToken">Исклучи</button>
+          </div>
+          <div class="sync-utility-actions">
+            <button type="button" class="card-action" id="downloadNoticesJsonBtn" data-i18n="btnDownloadJson">Преземи notices.json</button>
+            <button type="button" class="card-action" id="resetDraftNoticesBtn" data-i18n="btnResetDrafts">Врати оригинални објави</button>
+          </div>
+        </div>
+      </details>
+
+      <form id="staffNoticeForm" class="stack-form staff-notice-form" novalidate>
+        <div class="form-split">
+          <div class="form-row">
+            <label for="noticeCatSelect" data-i18n="lblNoticeCategory">Категорија</label>
+            <select id="noticeCatSelect">
+              <option value="notices" data-i18n="filterNotices">Соопштенија</option>
+              <option value="enrollment" data-i18n="filterEnrollment">Уписи</option>
+              <option value="events" data-i18n="filterEvents">Настани</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="noticeDateInput" data-i18n="lblNoticeDate">Датум</label>
+            <input type="text" id="noticeDateInput" required data-placeholder-i18n="phNoticeDate" placeholder="пр. 13 Дек 2026" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label for="noticePrimaryLang" data-i18n="lblPrimaryLang">Примарен јазик (задолжително)</label>
+          <select id="noticePrimaryLang">
+            <option value="mk">Македонски (МК)</option>
+            <option value="sq">Shqip (SQ)</option>
+            <option value="tr">Türkçe (TR)</option>
+            <option value="en">English (EN)</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="noticePrimaryTitle" data-i18n="lblNoticeTitle">Наслов</label>
+          <input type="text" id="noticePrimaryTitle" required data-placeholder-i18n="phNoticeTitle" placeholder="Краток и јасен наслов..." />
+        </div>
+
+        <div class="form-row">
+          <label for="noticePrimarySummary" data-i18n="lblNoticeSummary">Краток опис (картичка)</label>
+          <textarea id="noticePrimarySummary" rows="2" required data-placeholder-i18n="phNoticeSummary" placeholder="Главна информација во 1–2 реченици..."></textarea>
+        </div>
+
+        <div class="form-row">
+          <label for="noticePrimaryFull" data-i18n="lblNoticeFull">Целосен текст (опционално)</label>
+          <textarea id="noticePrimaryFull" rows="3" data-placeholder-i18n="phNoticeFull" placeholder="Дополнителни детали, термини или упатства..."></textarea>
+        </div>
+
+        <details class="translations-details">
+          <summary data-i18n="optTranslationsSummary">+ Додај опционални преводи (МК / SQ / TR / EN)</summary>
+          <div class="translations-grid" id="optionalTranslationsGrid"></div>
+        </details>
+
+        <button type="submit" class="btn btn--primary btn--full" id="publishNoticeBtn" data-i18n="btnPublishNotice">Објави соопштение</button>
+        <div class="form-feedback" id="staffNoticeFeedback" aria-live="polite"></div>
+      </form>
+
+      <div class="manage-existing">
+        <h4 data-i18n="existingNoticesTitle">Објавени соопштенија</h4>
+        <div class="manage-list" id="manageNoticesList"></div>
       </div>
     </div>
   </div>
